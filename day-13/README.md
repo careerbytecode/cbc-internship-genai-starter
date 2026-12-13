@@ -27,9 +27,9 @@ What I learned: ...
 6. Read what it prints. No red error? Good. Take a screenshot of the output (Windows: Win + Shift + S, Mac: Cmd + Shift + 4) and save it as `output_day13.png`.
 7. Make project/app.py from the script and day-13/try_agent.py.
 8. Run: `python day-13/try_agent.py`, then `python project/app.py` and try it with Thunder Client or curl.
-9. Finish `project/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day13.png` and add the line `![output](output_day13.png)`.
+9. Finish `day-13/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day13.png` and add the line `![output](output_day13.png)`.
 10. Save it on GitHub: `git add .` then `git commit -m "Day 13: Project: an agent with a tool"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
-11. Open https://github.com/<your-username>/cbc-internship-genai/tree/main/project and check your files are there. Copy that address, paste it in the Day 13 box below and press Send. Day 14 opens at once.
+11. Open https://github.com/<your-username>/cbc-internship-genai/tree/main/day-13 and check your files are there. Copy that address, paste it in the Day 13 box below and press Send. Day 14 opens at once.
 12. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-genai` first. Still stuck: ask in the class Q&A with a screenshot.
 
 ## Task
