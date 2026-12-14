@@ -22,5 +22,6 @@ Run every script from this folder, for example `python day-01/...`.
 - `data/handbook/transport.md`
 - `data/eval.csv`
 - `data/chats.txt`
+- `make_my_data.py`
 
 CareerByteCode Team
